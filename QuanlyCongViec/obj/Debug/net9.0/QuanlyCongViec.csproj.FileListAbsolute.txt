@@ -1,0 +1,14 @@
+D:\Baitapnop\buoi8\QuanlyCongViec\bin\Debug\net9.0\QuanlyCongViec.exe
+D:\Baitapnop\buoi8\QuanlyCongViec\bin\Debug\net9.0\QuanlyCongViec.deps.json
+D:\Baitapnop\buoi8\QuanlyCongViec\bin\Debug\net9.0\QuanlyCongViec.runtimeconfig.json
+D:\Baitapnop\buoi8\QuanlyCongViec\bin\Debug\net9.0\QuanlyCongViec.dll
+D:\Baitapnop\buoi8\QuanlyCongViec\bin\Debug\net9.0\QuanlyCongViec.pdb
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.GeneratedMSBuildEditorConfig.editorconfig
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.AssemblyInfoInputs.cache
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.AssemblyInfo.cs
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.csproj.CoreCompileInputs.cache
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.dll
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\refint\QuanlyCongViec.dll
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.pdb
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\QuanlyCongViec.genruntimeconfig.cache
+D:\Baitapnop\buoi8\QuanlyCongViec\obj\Debug\net9.0\ref\QuanlyCongViec.dll

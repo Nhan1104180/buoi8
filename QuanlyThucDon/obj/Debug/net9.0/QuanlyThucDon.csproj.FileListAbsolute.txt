@@ -1,0 +1,14 @@
+D:\Baitapnop\buoi8\QuanlyThucDon\bin\Debug\net9.0\QuanlyThucDon.exe
+D:\Baitapnop\buoi8\QuanlyThucDon\bin\Debug\net9.0\QuanlyThucDon.deps.json
+D:\Baitapnop\buoi8\QuanlyThucDon\bin\Debug\net9.0\QuanlyThucDon.runtimeconfig.json
+D:\Baitapnop\buoi8\QuanlyThucDon\bin\Debug\net9.0\QuanlyThucDon.dll
+D:\Baitapnop\buoi8\QuanlyThucDon\bin\Debug\net9.0\QuanlyThucDon.pdb
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.GeneratedMSBuildEditorConfig.editorconfig
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.AssemblyInfoInputs.cache
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.AssemblyInfo.cs
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.csproj.CoreCompileInputs.cache
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.dll
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\refint\QuanlyThucDon.dll
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.pdb
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\QuanlyThucDon.genruntimeconfig.cache
+D:\Baitapnop\buoi8\QuanlyThucDon\obj\Debug\net9.0\ref\QuanlyThucDon.dll
